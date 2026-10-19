@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** For a current alternative, see [stream-chat-test-data-cli](https://github.com/GetStream/stream-chat-test-data-cli).
+
 # Stream Chat Test Data Web App
 
 ## Process
